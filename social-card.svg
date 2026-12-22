@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14271f"/>
+  <rect x="0" y="618" width="1200" height="12" fill="#c6a25c"/>
+  <text x="90" y="124" fill="#c6a25c" font-family="Libre Caslon Text,Georgia,serif" font-size="34">Yi Xia (Sean), AI Developer</text>
+  <g fill="#fffefb" font-family="Libre Caslon Display,Georgia,serif" font-size="92">
+    <text x="86" y="252">I turn slow, manual</text>
+    <text x="86" y="354">work into AI systems</text>
+    <text x="86" y="456">that people use.</text>
+  </g>
+  <text x="90" y="552" fill="#cfd6cf" font-family="Hanken Grotesk,Segoe UI,Arial,sans-serif" font-size="30">Business automation, private LLM tools and computer vision. Auckland.</text>
+</svg>
